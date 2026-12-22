@@ -1,0 +1,23 @@
+{
+ "_lisez_moi": "Facultatif : actions propres à une commune, à placer dans son dossier « ABS <Commune> ». Le reste vient d’organisation.json.",
+ "actions_commune": [
+  {
+   "titre": "Relais parental",
+   "detail": "exemple",
+   "theme": "menages"
+  }
+ ],
+ "actions_epci": [
+  {
+   "titre": "Bus santé itinérant",
+   "detail": "exemple",
+   "theme": "sante"
+  }
+ ],
+ "a_faire": [
+  {
+   "quoi": "Vérifier la fiche du CCAS dans l’annuaire Service-public.",
+   "priorite": 2
+  }
+ ]
+}

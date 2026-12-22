@@ -1,0 +1,25 @@
+{
+ "revenus": {
+  "message": "La pauvreté et les bas revenus pèsent plus qu’ailleurs",
+  "locales": [
+   "Demandes d’aide financière reçues : 180 en 2026, soit +50 % depuis 2024.",
+   "Repère public : taux de pauvreté, 26,0 % (Loiret : 15,0 %)."
+  ],
+  "observations": []
+ },
+ "menages": {
+  "message": "Des familles et des personnes seules à accompagner",
+  "locales": [
+   "Situations de violences intrafamiliales accompagnées : moins de 5 en 2026.",
+   "Repère public : violences physiques intrafamiliales enregistrées, 6,5 (Loiret : 4,0)."
+  ],
+  "observations": []
+ },
+ "logement": {
+  "message": "Le logement ou la mobilité pèsent sur les ménages",
+  "locales": [],
+  "observations": [
+   "Constat fictif : les demandes arrivent dès octobre."
+  ]
+ }
+}

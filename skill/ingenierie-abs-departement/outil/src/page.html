@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ABS autonome — @@DEP@@</title>
+<link rel="stylesheet" href="prise-en-main/prise-en-main.css">
+<style>/*@@STYLE@@*/</style>
+</head>
+<body>
+<a class="evit" href="#contenu">Aller au contenu</a>
+<header class="tete">
+  <div><h1>ABS autonome</h1><p class="sous" id="ou">Analyse des besoins sociaux · @@DEP@@</p></div>
+  <div class="actions" id="barre">
+    <button type="button" class="bt d" id="reprendre" data-tuto="reprendre">Reprendre un travail</button>
+    <button type="button" class="bt p" id="enregistrer" data-tuto="enregistrer" disabled>Enregistrer mon travail</button>
+  </div>
+</header>
+<div id="perime"></div>
+<nav class="etapes" aria-label="Étapes" id="etapes" data-tuto="etapes"></nav>
+<main id="contenu" tabindex="-1"><p id="charge">Ouverture des données du département…</p></main>
+<footer class="bas">
+  <p id="pied"></p>
+  <details><summary>Accessibilité : non conforme</summary><p>Cet outil n’a pas fait l’objet d’un audit d’accessibilité : il est donc déclaré non conforme. Il a été conçu pour être utilisable au clavier, avec un lecteur d’écran et à fort grossissement. Signalez toute difficulté à la personne qui vous a transmis l’outil.</p></details>
+</footer>
+<!-- Repères de la visite guidée pour les écrans affichés plus tard : la visite ouvre l'écran, puis éclaire l'élément visible. -->
+<div hidden><i data-tuto="chiffres"></i><i data-tuto="themes"></i><i data-tuto="modele"></i><i data-tuto="importer"></i><i data-tuto="saisie"></i><i data-tuto="sujets"></i><i data-tuto="relu"></i><i data-tuto="documents"></i></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<label class="evit" for="fichier-travail">Fichier de travail</label><input type="file" id="fichier-travail" accept=".json" hidden>
+<label class="evit" for="fichier-tableur">Tableur</label><input type="file" id="fichier-tableur" accept=".xlsx,.csv,.txt" hidden>
+<label class="evit" for="fichier-logo">Logo</label><input type="file" id="fichier-logo" accept="image/png,image/jpeg" hidden>
+<script id="paquet" type="text/plain">@@PAQUET@@</script>
+<script>/*@@BIBLIOTHEQUES@@*/</script>
+<script src="prise-en-main/prise-en-main.js"></script>
+<script>/*@@CODE@@*/</script>
+</body>
+</html>

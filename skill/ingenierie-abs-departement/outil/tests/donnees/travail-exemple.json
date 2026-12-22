@@ -1,0 +1,34 @@
+{
+ "outil": "abs-autonome",
+ "format": 1,
+ "dep": "45",
+ "code": "45155",
+ "nom": "Gien",
+ "relu": true,
+ "auteur": "CCAS de Gien (exemple inventé)",
+ "rubriques": [
+  {
+   "id": "aides_demandees",
+   "valeurs": {
+    "2024": 120,
+    "2025": 131,
+    "2026": 180
+   }
+  },
+  {
+   "id": "violences",
+   "valeurs": {
+    "2026": 3
+   }
+  }
+ ],
+ "observations": {
+  "logement": [
+   "Constat fictif : les demandes arrivent dès octobre."
+  ]
+ },
+ "acteurs": [],
+ "questionnaire": [],
+ "quartiers": [],
+ "enjeux": []
+}

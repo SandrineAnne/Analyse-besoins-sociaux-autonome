@@ -1,0 +1,54 @@
+{
+ "_lisez_moi": "À passer avec --organisation. Seuls « organisme » et « departements » sont obligatoires. Supprimer ce qui ne sert pas. Uniquement des actions publiques, jamais de nom de personne.",
+ "organisme": "Département d’Exemple",
+ "offre": "Ingénierie aux communes",
+ "departements": [
+  "86"
+ ],
+ "noms_departements": {
+  "86": "la Vienne"
+ },
+ "logo": "logo.png",
+ "mention": "Réalisé avec l’appui du Département d’Exemple",
+ "credit": "outil proposé par le Département d’Exemple",
+ "couleurs": {
+  "principale": "283583",
+  "accent": "44BDD0",
+  "accent_fonce": "157C8E"
+ },
+ "partenaires": [
+  "Service social du Département : accompagnement social, protection de l’enfance, insertion (RSA)",
+  "Maison de l’autonomie : personnes âgées, personnes handicapées (APA, PCH)",
+  "Protection maternelle et infantile (Département)",
+  "CAF : allocataires, petite enfance, parentalité",
+  "MSA : ressortissants agricoles",
+  "CPAM et complémentaire santé solidaire",
+  "France Travail et mission locale",
+  "Bailleurs sociaux",
+  "Associations caritatives, d’insertion, centres sociaux"
+ ],
+ "pistes": {},
+ "actions_departement": [
+  {
+   "titre": "Plan départemental bien vieillir",
+   "detail": "exemple : à remplacer par une action publiée",
+   "theme": "age"
+  }
+ ],
+ "note_actions": "Actions recensées dans les délibérations publiques du Département, à faire valider par les directions.",
+ "par_commune": {},
+ "hors": [],
+ "titre_accompagnement": "Comment utiliser ce kit",
+ "accompagnement": [
+  "Commencer par « Ce qu’il reste à compléter » : la liste de ce que les données publiques ne disent pas.",
+  "Les données et l’outil sont mis à jour chaque année par le Département."
+ ],
+ "contact": "Les données du Département listées dans « Ce qu’il reste à compléter » peuvent lui être demandées par le maire.",
+ "donnees_a_fournir": [
+  {
+   "quoi": "À demander au Département si utile : bénéficiaires de l’APA et de la PCH résidant dans la commune, en nombres agrégés.",
+   "qui": "Département, maison de l’autonomie",
+   "pourquoi": "Données non publiées, utiles au volet vieillissement et handicap ; les petits effectifs ne sont pas communiqués."
+  }
+ ]
+}

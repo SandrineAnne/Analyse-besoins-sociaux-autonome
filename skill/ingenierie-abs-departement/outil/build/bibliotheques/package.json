@@ -1,0 +1,17 @@
+{
+  "name": "abs-autonome-bibliotheques",
+  "version": "1.1.0",
+  "description": "Bibliothèques embarquées dans ABS autonome",
+  "license": "EUPL-1.2",
+  "dependencies": {
+    "docx": "9.16.2",
+    "jszip": "3.10.1",
+    "pptxgenjs": "4.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "overrides": {
+    "image-size": "2.0.4"
+  }
+}

@@ -1,0 +1,1 @@
+Refaire les bibliothèques embarquées : `npm ci`, puis `npx esbuild entree.js --bundle --minify --charset=utf8 --legal-comments=external --outfile=../../src/bibliotheques/bibliotheques.min.js`. Vérifier ensuite `npm audit` et relancer les tests.
