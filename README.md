@@ -43,7 +43,7 @@ Département, intercommunalité, agence d'ingénierie : la méthode complète es
 Un retour, une erreur, une idée ? Ouvrez une [discussion ou un signalement](https://github.com/SandrineAnne/Analyse-besoins-sociaux-autonome/issues), sans jamais y mettre de donnée sur une personne.
 
 ## Utiliser hors ligne
-Ouvrez le fichier de votre département dans [`departements/`](departements), téléchargez-le, puis ouvrez-le d'un double-clic. Un lien direct vers une commune : ajoutez `#` et son code Insee à l'adresse, par exemple [`abs-86-vienne.html#86140`](https://sandrineanne.github.io/Analyse-besoins-sociaux-autonome/departements/abs-86-vienne.html#86140).
+Ouvrez le fichier de votre département dans [`departements/`](departements), téléchargez-le, puis ouvrez-le d'un double-clic. Un lien direct vers une commune : ajoutez `#` et son code Insee (pas son code postal) à l'adresse, par exemple [`abs-86-vienne.html#86140`](https://sandrineanne.github.io/Analyse-besoins-sociaux-autonome/departements/abs-86-vienne.html#86140).
 
 ## Données et licence
 Carte d'accueil : part des 65 ans ou plus par commune (Insee, recensement 2023) ; la taille de chaque point suit la superficie de la commune.

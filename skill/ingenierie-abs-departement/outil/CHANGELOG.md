@@ -1,5 +1,14 @@
 # Journal des versions — abs-autonome
 
+## [1.3.0] — 2026-12-22
+### Ajouté
+- Recherche par code postal ou par code Insee, dans l'outil et sur la page d'accueil.
+- Codes postal et Insee affichés sous le nom de la commune : l'adresse de la page contient le code Insee. Question ajoutée à l'aide.
+### Modifié
+- La commune d'exemple de la visite guidée est une petite commune, plus la plus grande du département.
+### Inchangé
+- Données, calculs, phrases et documents.
+
 ## [1.2.0] — 2026-12-22
 ### Modifié
 - Documents redessinés : couverture pleine page avec la carte des communes voisines et le panneau d'entrée de ville, chiffre clé en grand, propositions à débattre sur fond jaune, calendrier en forme de route. Le rouge désigne toujours la commune, le jaune ce qui se débat.

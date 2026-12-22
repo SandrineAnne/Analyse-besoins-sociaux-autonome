@@ -1,6 +1,6 @@
 # ABS autonome — code de l'outil
 
-Version : 1.2.0
+Version : 1.3.0
 
 Page HTML sans serveur, assemblée en un fichier par département. Mode d'emploi pour fabriquer : `../references/outil-autonome.md`.
 

@@ -1,6 +1,6 @@
 # Composants — abs-autonome
 
-Version documentée : 1.2.0
+Version documentée : 1.3.0
 
 Les trois bibliothèques sont embarquées dans chaque fichier (`src/bibliotheques/bibliotheques.min.js`), refaites à partir de `build/bibliotheques/`. Projets libres sans date de fin publiée : on suit leurs versions et les alertes de sécurité à chaque mise à jour annuelle. `image-size`, dépendance de pptxgenjs, n'est pas embarquée ; elle est fixée à une version corrigée.
 

@@ -186,7 +186,7 @@ def fiche(code, meta, epcis):
         if k in ec:
             raisons[ids[k]] = 'chiffre écarté : le fichier de la source compte plus de personnes que d’habitants'
     z = d.get('zonage_sante') or {}
-    out = {'n': d['territoires']['COM']['nom'], 'e': ep, 'pg': d['territoires']['COM'].get('population_geo') or 0, 'v': [vals.get(k) for k in range(len(meta))], 'm': mil,
+    out = {'n': d['territoires']['COM']['nom'], 'e': ep, 'pg': d['territoires']['COM'].get('population_geo') or 0, 'po': sorted((N.COMMUNES.get(code) or {}).get('codesPostaux') or []), 'v': [vals.get(k) for k in range(len(meta))], 'm': mil,
            'eq': [d['equipements'][k]['valeurs'].get('COM') or 0 for k in d['equipements']], 'ag': d['ages']['parts'].get('COM'),
            'cc': [list(x) for x in livrables.chiffres_cles(d)], 'th': th, 'nd': raisons,
            're': r['resume'], 'en': [{'th': x['theme'], 'ti': x['titre'], 'co': x['constats']} for x in r['enjeux']], 'at': r['atouts'], 'se': r['sans_enjeu'], 'au': r['auteur'],

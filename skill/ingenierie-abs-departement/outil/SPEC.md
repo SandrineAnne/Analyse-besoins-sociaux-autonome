@@ -1,4 +1,4 @@
-# SPEC — ABS autonome — v1.2.0
+# SPEC — ABS autonome — v1.3.0
 
 Statut : version 1.0.0
 Date : 22/12/2026
@@ -36,6 +36,7 @@ Une commune qui n'a ni statisticien ni budget d'étude doit pouvoir produire seu
 - **RG-08** — Une donnée locale complète les données publiques ; elle ne les remplace jamais.
 - **RG-09** — Tant que la commune n'a pas relu, les documents portent « Version de travail ».
 - **RG-10** — L'outil affiche la date de ses données et prévient au-delà de quinze mois.
+- **RG-11** — Une commune se trouve par son nom, son code postal ou son code Insee ; les deux codes sont affichés, et l'écran dit que l'adresse de la page contient le code Insee.
 
 ## 5. Données
 - **Dans le fichier** : les mêmes indicateurs publics que les kits, pour toutes les communes du département, avec les contours pour les cartes.

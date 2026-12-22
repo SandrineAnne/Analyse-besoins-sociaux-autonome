@@ -1,6 +1,6 @@
 # Contrat d'entrée — abs-autonome
 
-Version documentée : 1.2.0
+Version documentée : 1.3.0
 
 | Entrée | Produite par | Format attendu (version, colonnes clés) | Fichier exemple | Si le format change |
 |---|---|---|---|---|

@@ -82,6 +82,12 @@ test('Reprise : aller-retour fidèle, fichier étranger ou d’un autre départe
 test('Grammaire des noms de lieux', () => {
   const l = A.F.lieu; eg([l.de('Amilly'), l.de('Le Malesherbois'), l.a('Le Malesherbois'), l.de('Les Choux'), l.a('Gien')], ['d’Amilly', 'du Malesherbois', 'au Malesherbois', 'des Choux', 'à Gien']);
 });
+test('RG-11 recherche par nom, code postal ou code Insee', () => {
+  const l = A.D.liste(), noms = (q) => A.D.trouver(l, q).map((x) => x.nom), g = A.D.P.com['45155'];
+  eg(noms('45155').filter((x) => x === 'Gien'), ['Gien']); assert.equal(A.D.trouver(l, '45155').find((x) => x.nom === 'Gien').par, 'insee');
+  assert.ok(noms(g.po[0]).includes('Gien')); assert.ok(noms(g.po[0]).length > 1, 'un code postal est partagé'); assert.ok(noms(g.po[0].slice(0, 3)).includes('Gien'));
+  assert.ok(noms('gien').includes('Gien')); eg(noms('99999'), []); eg(A.D.postaux(['1', '2', '3']), '1 et 2 autres');
+});
 test('Paris : le repère est la France, pas Paris', () => {
   const B = charger(), P = JSON.parse(lire('tests/donnees/paquet-essai.json')); P.dep.ref = 'France'; B.D.charger(P);
   const t = B.D.territoire('45155'); assert.equal(t.dep.nom, 'France'); assert.equal(t.sansDep, true); assert.equal(B.CLASSES.proche, 'Proche de la moyenne nationale');

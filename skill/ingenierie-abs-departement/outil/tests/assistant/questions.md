@@ -1,6 +1,6 @@
 # Questions d'essai de l'assistant — abs-autonome
 
-Version documentée : 1.2.0
+Version documentée : 1.3.0
 
 Écrites comme un agent les taperait, à remplacer peu à peu par de vraies questions.
 
@@ -29,6 +29,7 @@ Version documentée : 1.2.0
 - un document court pour les élus → Quel document pour les élus
 - organiser une réunion avec les partenaires → Comment organiser la concertation
 - actualiser les chiffres → Comment mettre à jour les données
+- le code postal affiché en haut est faux → Pourquoi le numéro dans l’adresse n’est-il pas mon code postal
 - quelle est la météo demain → aucune
 - comment faire un gâteau au chocolat → aucune
 - quel est le salaire du maire → aucune

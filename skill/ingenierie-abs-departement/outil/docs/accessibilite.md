@@ -1,6 +1,6 @@
 # Accessibilité — abs-autonome
 
-Version documentée : 1.2.0
+Version documentée : 1.3.0
 
 Cette fiche est la déclaration d'accessibilité de l'outil : où il en est, comment signaler une difficulté, ce qui a été vérifié. La loi vise aussi les outils internes (intranet, extranet, progiciels).
 

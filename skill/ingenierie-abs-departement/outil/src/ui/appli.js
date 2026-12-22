@@ -1,7 +1,7 @@
 /* Interface : cinq étapes, une fiche de travail en mémoire, aucun envoi (RG-01). */
 (function (A) {
   'use strict';
-  const APP_VERSION = '1.2.0', V = A.V, F = A.F, e = V.e, $ = (id) => document.getElementById(id);
+  const APP_VERSION = '1.3.0', V = A.V, F = A.F, e = V.e, $ = (id) => document.getElementById(id);
   const E = { etape: 1, T: null, p: null, vue: 'essentiel', onglet: 'activite', modifie: false, msg: null, liste: [] };
   const ETAPES = [[1, 'Ma commune'], [2, 'Comprendre'], [3, 'Compléter'], [4, 'Relire et choisir'], [5, 'Télécharger']];
   const ERREURS = {
@@ -40,16 +40,16 @@
   function vueCommune() {
     const P = A.D.P, T = E.T;
     return `<div class="accueil"><div><p class="sur">Étape 1</p><h2 class="grand">Quelle est votre commune ?</h2><p>Vous obtenez son diagnostic social, des cartes et des documents prêts à compléter. Vous pouvez aussi choisir une intercommunalité.</p>${message()}
-      <label class="champ"><span>Nom de la commune ou de l’intercommunalité</span><input type="search" id="cherche" autocomplete="off" data-tuto="commune" value="${T ? e(T.nom) : ''}" aria-describedby="aide-c"></label><p class="pt" id="aide-c">${Object.keys(P.com).length} communes et ${Object.keys(P.int).length} intercommunalités : ${e(P.dep.nom)}. Pour un autre département, ouvrez le fichier qui porte son numéro.</p><ul class="res" id="resultats"></ul>
-      ${T ? `<div class="encadre" data-tuto="choisie"><h3>${e(T.nom)}</h3><p>${T.interco ? T.membres.length + ' communes · ' : ''}${F.nombre(T.ind('pop') ? T.ind('pop').valeurs.COM : null)} habitants${T.epci ? ' · ' + e(T.epci.nom) : ''}</p>${T.f.ac.filter((x) => x[0] === 1 && /CCAS|CIAS/.test(x[1]) && /Confirmer|confirmer|Aucun/.test(x[1])).map((x) => `<p><b>À vérifier.</b> ${e(x[1])}</p>`).join('')}</div>
+      <label class="champ"><span>Nom ou code postal de la commune, ou nom de l’intercommunalité</span><input type="search" id="cherche" autocomplete="off" data-tuto="commune" value="${T ? e(T.nom) : ''}" aria-describedby="aide-c"></label><p class="pt" id="aide-c">${Object.keys(P.com).length} communes et ${Object.keys(P.int).length} intercommunalités : ${e(P.dep.nom)}. Pour un autre département, ouvrez le fichier qui porte son numéro.</p><ul class="res" id="resultats"></ul>
+      ${T ? `<div class="encadre" data-tuto="choisie"><h3>${e(T.nom)}</h3><p>${T.interco ? T.membres.length + ' communes · ' : ''}${F.nombre(T.ind('pop') ? T.ind('pop').valeurs.COM : null)} habitants${T.epci ? ' · ' + e(T.epci.nom) : ''}</p><p class="pt">${T.interco ? 'Numéro Siren ' + e(T.code) + ' : c’est lui' : (T.po.length ? 'Code postal ' + e(A.D.postaux(T.po)) + ' · ' : '') + 'Code Insee ' + e(T.code) + ' : c’est ce numéro, propre à chaque commune,'} qui figure dans l’adresse de la page.</p>${T.f.ac.filter((x) => x[0] === 1 && /CCAS|CIAS/.test(x[1]) && /Confirmer|confirmer|Aucun/.test(x[1])).map((x) => `<p><b>À vérifier.</b> ${e(x[1])}</p>`).join('')}</div>
       <div class="deux"><label class="champ"><span>Au nom de qui ?</span><input type="text" id="auteur" maxlength="120" value="${e(E.p.auteur)}"></label><div class="champ"><span class="lab">Votre logo (facultatif)</span><div class="rang"><button type="button" class="bt d" id="logo">${E.p.logo ? 'Changer le logo' : 'Ajouter un logo'}</button>${E.p.logo ? `<img src="${E.p.logo.url}" alt="Logo choisi" style="max-height:44px;max-width:130px"><button type="button" class="bt d" id="sans-logo">Retirer</button>` : ''}</div></div></div>${suite(2, 'Découvrir le diagnostic')}` : ''}</div>
       <div><div class="affiche">${A.K.affiche(T, { largeur: 1000, hauteur: 560, y: T ? .74 : .5, etendue: T ? .9 : .9, nu: true })}</div><div class="gar"><div><b>Rien ne sort de votre poste.</b><br>L’outil fonctionne sans connexion. Vos chiffres ne sont envoyés à personne.</div><div><b>Sans intelligence artificielle.</b><br>Les phrases viennent de règles écrites, les mêmes pour toutes les communes.</div><div><b>Des données publiques datées.</b><br>Préparées le ${new Date(P.date + 'T12:00').toLocaleDateString('fr-FR')}. Chaque chiffre porte sa source.</div><div><b>Un point de départ.</b><br>L’analyse se construit ensuite avec les partenaires et les habitants.</div></div></div></div>`;
   }
   function chercher(q) {
-    const c = A.D.cle(q), u = $('resultats'); if (!u) return; u.innerHTML = '';
-    if (c.length < 1 || (E.T && q === E.T.nom)) return;
-    const l = E.liste.filter((x) => x.cle.startsWith(c)).concat(E.liste.filter((x) => !x.cle.startsWith(c) && x.cle.includes(c))).slice(0, 30);
-    u.innerHTML = l.length ? l.map((x) => `<li><button type="button" data-code="${e(x.code)}">${e(x.nom)}<small>${x.type === 'commune' ? '' : 'intercommunalité · '}${F.nombre(x.hab)} hab.</small></button></li>`).join('') : '<li style="padding:12px 14px">Aucun nom ne correspond dans ce département.</li>';
+    const u = $('resultats'); if (!u) return; u.innerHTML = '';
+    if (A.D.cle(q).length < 1 || (E.T && q === E.T.nom)) return;
+    const l = A.D.trouver(E.liste, q).slice(0, 30);
+    u.innerHTML = l.length ? l.map((x) => `<li><button type="button" data-code="${e(x.code)}">${e(x.nom)}<small>${x.type === 'commune' ? (x.po.length ? e(A.D.postaux(x.po)) + ' · ' : '') + (x.par === 'insee' ? 'code Insee ' + e(x.code) + ' · ' : '') : 'intercommunalité · '}${F.nombre(x.hab)} hab.</small></button></li>`).join('') : '<li style="padding:12px 14px">Aucune commune ne correspond dans ce département.</li>';
   }
   function choisir(code) { E.T = A.D.territoire(code); E.p = A.PROJET.nouveau(E.T); E.vue = 'essentiel'; E.msg = null; E.modifie = false; dessiner(); toast(E.T.nom + ' : le diagnostic est prêt.'); const b = document.querySelector('[data-aller="2"].p'); if (b) b.focus(); }
 
@@ -191,7 +191,7 @@
     document.addEventListener('click', clic); document.addEventListener('change', (ev) => { const el = ev.target; if (el.type === 'file') { const f = el.files[0]; el.value = ''; if (f) (el.id === 'fichier-tableur' ? importer : el.id === 'fichier-logo' ? prendreLogo : reprendre)(f); } else if (E.p) saisie(el); });
     document.addEventListener('input', (ev) => { if (ev.target.id === 'cherche') chercher(ev.target.value); }); window.addEventListener('beforeunload', (ev) => { if (E.modifie) { ev.preventDefault(); ev.returnValue = ''; } });
     { const c = location.hash.slice(1); if (/^(\d{9}|\d[\dAB]\d{3})$/.test(c) && A.D.territoire(c)) { E.T = A.D.territoire(c); E.p = A.PROJET.nouveau(E.T); } }
-    dessiner(); if (A.aide) A.aide(APP_VERSION, { aller, choisirExemple() { if (!E.T) choisir(E.liste.filter((x) => x.type === 'commune').sort((a, b) => b.hab - a.hab)[0].code); }, vue(v) { E.vue = v; dessiner(); } });
+    dessiner(); if (A.aide) A.aide(APP_VERSION, { aller, choisirExemple() { if (!E.T) choisir(E.liste.filter((x) => x.type === 'commune').sort((a, b) => Math.abs(a.hab - 2500) - Math.abs(b.hab - 2500))[0].code); }, vue(v) { E.vue = v; dessiner(); } });
   }
   A.APPLI = { E, importer, ERREURS };
   demarrer().catch((err) => { console.error(err); $('contenu').innerHTML = '<div class="msg ko" role="alert"><b>L’outil n’a pas pu s’ouvrir.</b><br>Utilisez une version récente d’Edge, de Firefox ou de Chrome. Si le problème continue, téléchargez à nouveau le fichier.</div>'; });
