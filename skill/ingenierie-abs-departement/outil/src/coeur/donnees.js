@@ -39,8 +39,8 @@
   const rep = (dep, fr) => (P.dep.ref ? fr : dep);
   A.D = { rep, charger, liste, territoire, cle, get P() { return P; } };
   A.STATUTS = {
-    fort: ['Écart à examiner', '#C4423F', '▲'], surveiller: ['Point à surveiller', '#A86F00', '◆'], peu: ['Trop peu de cas pour conclure', '#5B6470', '○'],
-    proche: ['Proche du département', '#5B6470', '●'], favorable: ['Plutôt favorable', '#157C8E', '✓'],
+    fort: ['Écart à examiner', '#7A1F5C', '▲'], surveiller: ['Point à surveiller', '#8A5A00', '◆'], peu: ['Trop peu de cas pour conclure', '#5B6470', '○'],
+    proche: ['Proche du département', '#5B6470', '●'], favorable: ['Plutôt favorable', '#1F6F5C', '✓'],
   };
   A.CLASSES = { fort: 'Écart marqué', modere: 'Écart modéré', proche: 'Proche du département', favorable: 'Plus favorable', tres_favorable: 'Nettement plus favorable', repere: 'Repère (voir zonage ARS)' };
 })(globalThis.ABS = globalThis.ABS || {});

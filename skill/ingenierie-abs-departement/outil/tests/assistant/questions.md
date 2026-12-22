@@ -1,6 +1,6 @@
 # Questions d'essai de l'assistant — abs-autonome
 
-Version documentée : 1.1.0
+Version documentée : 1.2.0
 
 Écrites comme un agent les taperait, à remplacer peu à peu par de vraies questions.
 

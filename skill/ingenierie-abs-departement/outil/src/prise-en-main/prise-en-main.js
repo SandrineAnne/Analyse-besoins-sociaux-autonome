@@ -500,14 +500,14 @@
   function mascotte(classe) {
     const id = 'pem-m' + (++nMascotte);
     return '<svg class="' + (classe || 'pem-mascotte') + '" viewBox="0 0 300 290" aria-hidden="true" focusable="false">' +
-      '<defs><radialGradient id="' + id + '" cx="34%" cy="28%" r="85%"><stop offset="0" stop-color="#FFD866"/><stop offset=".55" stop-color="#FAB40A"/>' +
+      '<defs><radialGradient id="' + id + '" cx="34%" cy="28%" r="85%"><stop offset="0" stop-color="#FFD866"/><stop offset=".55" stop-color="#FFC533"/>' +
       '<stop offset="1" stop-color="#E09300"/></radialGradient></defs>' +
       '<path d="M70 30h160a50 50 0 0 1 50 50v90a50 50 0 0 1-50 50h-90l-48 36 10-36h-32a50 50 0 0 1-50-50V80a50 50 0 0 1 50-50z" fill="url(#' + id + ')"/>' +
       '<ellipse cx="92" cy="66" rx="34" ry="16" fill="#fff" opacity=".35" transform="rotate(-18 92 66)"/>' +
-      '<ellipse cx="115" cy="118" rx="17" ry="23" fill="#1d2766"/><ellipse cx="185" cy="118" rx="17" ry="23" fill="#1d2766"/>' +
+      '<ellipse cx="115" cy="118" rx="17" ry="23" fill="#061A33"/><ellipse cx="185" cy="118" rx="17" ry="23" fill="#061A33"/>' +
       '<circle cx="121" cy="108" r="6" fill="#fff"/><circle cx="191" cy="108" r="6" fill="#fff"/>' +
-      '<ellipse cx="88" cy="154" rx="15" ry="9" fill="#ED6E6C" opacity=".6"/><ellipse cx="212" cy="154" rx="15" ry="9" fill="#ED6E6C" opacity=".6"/>' +
-      '<path d="M122 160Q150 188 178 160" stroke="#1d2766" stroke-width="10" stroke-linecap="round" fill="none"/></svg>';
+      '<ellipse cx="88" cy="154" rx="15" ry="9" fill="#C1121C" opacity=".6"/><ellipse cx="212" cy="154" rx="15" ry="9" fill="#C1121C" opacity=".6"/>' +
+      '<path d="M122 160Q150 188 178 160" stroke="#061A33" stroke-width="10" stroke-linecap="round" fill="none"/></svg>';
   }
   const sure = r => !!r && r.score >= SEUIL && (r.couverture >= 0.999 || (r.nb >= 3 && r.couverture >= 0.5));
 

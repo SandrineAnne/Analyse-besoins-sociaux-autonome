@@ -10,7 +10,7 @@ from . import visuels as V
 
 from .marque import PRINCIPALE, ACCENT, ACCENT_FONCE  # noqa: E402
 
-BLEU, TURQ, TURQ_F, ROSE, TXT, GRIS, LIGNE = PRINCIPALE, ACCENT, ACCENT_FONCE, 'ED6E6C', '1D2430', '5B6470', 'D5DAE3'
+BLEU, TURQ, TURQ_F, ROSE, TXT, GRIS, LIGNE = PRINCIPALE, ACCENT, ACCENT_FONCE, 'C1121C', '17202A', '56616D', 'D9DDE2'
 
 
 def document():
@@ -43,7 +43,7 @@ def document():
 
 
 def bord(cell, **cotes):
-    """bord(c, top=('44BDD0', 18), left=None…) : épaisseur en huitièmes de point."""
+    """bord(c, top=('E39B00', 18), left=None…) : épaisseur en huitièmes de point."""
     pr = cell._tc.get_or_add_tcPr()
     b = pr.find(qn('w:tcBorders'))
     if b is None:

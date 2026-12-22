@@ -30,7 +30,7 @@ from . import visuels as V
 from . import clair as C
 from . import cartes as K
 
-FOND_CLASSE = {'fort': 'F6D3CF', 'modere': 'FBE6D4', 'favorable': 'D9EEF4', 'tres_favorable': 'BFE3EE'}
+FOND_CLASSE = {'fort': 'EBD9E4', 'modere': 'FCEBC4', 'favorable': 'E0EFE8', 'tres_favorable': 'BFDFCF'}
 CLES = ['pop', 'taux_pauvrete', 'niveau_vie_median', 'chomage', 'rsa', 'familles_mono', 'seuls_80plus', 'apl_mg', 'part_y_ge65', 'menages_seuls', 'sans_diplome', 'proprietaires', 'trajet_voiture']
 
 
@@ -501,9 +501,9 @@ def page_html(d, r, chemin):
                         % (c, V.icone_svg(c, 52), e(C.NOMS[c]), _statut_html(d, c), e(msg(c)), _tuiles_html(DOC.tuiles_theme(d, c)),
                            (g or '') + ('<figcaption class="petit">n.d. = non disponible. %s</figcaption>' % e(' '.join(DOC.notes_graphe(d, c))) if DOC.notes_graphe(d, c) else ''), _unique(k, c) if k else '',
                            ul((r.get('themes') or {}).get(c, {}).get('commentaire') or C.phrases(d, c)),
-                           '<div class="debat">%s<div><b>À débattre avec les habitants et les partenaires</b>%s</div></div>' % (V.icone_svg('question', 34), ul(qs)) if qs else '', tete, rows, note_nd, extra))
+                           '<div class="debat">%s<div><b>Propositions à débattre avec les habitants et les partenaires</b>%s</div></div>' % (V.icone_svg('question', 34), ul(qs)) if qs else '', tete, rows, note_nd, extra))
     enjeux = ''.join('<div class="enjeu">%s<div><h3>%d. %s</h3>%s%s%s</div></div>' % (V.icone_svg(x['theme'], 40), k, e(x['titre']), ul(x.get('constats', [])[:2]),
-                     '<p><b class="t">À débattre :</b> <i>%s</i></p>' % e(x['questions'][0]) if x.get('questions') else '', '<p><b class="t">Piste à discuter :</b> %s</p>' % e(x['piste']) if x.get('piste') else '')
+                     '<p><b class="t">Proposition à débattre :</b> <i>%s</i></p>' % e(x['questions'][0]) if x.get('questions') else '', '<p><b class="t">Piste à discuter :</b> %s</p>' % e(x['piste']) if x.get('piste') else '')
                      for k, x in enumerate(r.get('enjeux', []), 1)) or '<p>%s</p>' % e(r.get('sans_enjeu') or '')
     ap = r.get('_appui') or {}
     appui_html = ''
@@ -542,13 +542,13 @@ def page_html(d, r, chemin):
 PAGE = '''<!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>@@TITRE@@</title>
 <style>
-:root{--b:#283583;--t:#44BDD0;--tf:#157C8E;--tx:#1D2430;--g:#5B6470;--l:#D5DAE3}
+:root{--b:#0B2545;--t:#E39B00;--tf:#1F6F5C;--tx:#17202A;--g:#56616D;--l:#D9DDE2}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.55 Arial,Helvetica,sans-serif;color:var(--tx);background:#fff}
 a{color:var(--b)}a:focus-visible,summary:focus-visible{outline:3px solid var(--t);outline-offset:2px}
 .app{display:grid;grid-template-columns:264px minmax(0,1fr)}
 aside{border-right:3px solid var(--t);padding:20px 16px;position:sticky;top:0;height:100vh;overflow:auto}
 aside .logo{width:150px;display:block;margin-bottom:18px}aside h1{font-size:22px;color:var(--b);margin:0;line-height:1.15}aside p{color:var(--g);font-size:13px;margin:4px 0 12px}
-nav a{display:flex;gap:10px;align-items:center;padding:6px 6px;color:var(--tx);text-decoration:none;font-size:14.500px;border-radius:6px}nav a:hover{background:#EEF7F9}
+nav a{display:flex;gap:10px;align-items:center;padding:6px 6px;color:var(--tx);text-decoration:none;font-size:14.500px;border-radius:6px}nav a:hover{background:#F4F6F8}
 main{padding:28px 40px 60px;max-width:1120px}
 .ouv svg{width:100%;height:auto;display:block}.ouv h2{font-size:40px;margin:0;color:var(--b);line-height:1.1}.ouv p.acc{font-size:20px;margin:6px 0 12px}.sur{color:var(--tf);font-weight:700;margin:0;font-size:14px}
 section{padding:34px 0 8px;border-top:1px solid var(--l);margin-top:34px;scroll-margin-top:8px}
@@ -563,7 +563,7 @@ h2{font-size:25px;line-height:1.2;color:var(--b);margin:2px 0 0}h3{font-size:17p
 .debat,.enjeu{display:flex;gap:16px}.debat{border:1px solid var(--l);border-left:6px solid var(--t);padding:14px 18px;margin:18px 0}.debat svg,.enjeu svg{flex:none}.debat ul{margin:6px 0 0}
 .enjeu{padding:16px 0;border-bottom:1px solid var(--l)}.enjeu h3{margin:0 0 4px}.enjeu p{margin:6px 0}.t{color:var(--tf)}ul{padding-left:20px;margin:6px 0}li{margin:3px 0}li::marker{color:var(--tf)}
 details{margin:14px 0}summary{cursor:pointer;color:var(--b);font-weight:700}.tab{overflow-x:auto;margin-top:10px}table{border-collapse:collapse;width:100%;font-size:14px}th{background:var(--b);color:#fff;text-align:left;padding:7px 9px}td{border-bottom:1px solid var(--l);padding:7px 9px;vertical-align:top}.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-.petit{font-size:14px}.jet{border-left:6px solid #ED6E6C;padding:8px 14px;margin:0 0 18px}.rep{list-style:none;padding:0;font-size:13.500px;margin:0}footer{color:var(--g);font-size:13px;margin-top:40px}
+.petit{font-size:14px}.jet{border-left:6px solid #C1121C;padding:8px 14px;margin:0 0 18px}.rep{list-style:none;padding:0;font-size:13.500px;margin:0}footer{color:var(--g);font-size:13px;margin-top:40px}
 @media(max-width:900px){.app{grid-template-columns:minmax(0,1fr)}.duo{grid-template-columns:minmax(0,1fr)}.vue{grid-template-columns:minmax(0,1fr)}section{overflow-wrap:anywhere}nav a{min-width:0}table{display:block;overflow-x:auto}figure svg{max-width:100%}aside{position:static;height:auto;border-right:0;border-bottom:3px solid var(--t)}nav{display:grid;grid-template-columns:1fr 1fr}main{padding:20px 16px}.ouv h2{font-size:32px}.statut{margin-left:0;display:block}}
 @media print{aside{display:none}.app{display:block}section{break-inside:avoid-page}}
 </style></head><body><div class="app">
@@ -642,7 +642,7 @@ def presentation_pptx(d, r, chemin, dossier_img, accent=W.ACCENT):
         if explication:
             texte(s, 3.5 if icone else 1.4, 2.35, 26, 0.9, explication, 13.5, couleur=GR)
         if statut:
-            texte(s, 24.8, 3.6, 8.2, 0.8, '%s %s' % (statut[2], statut[0]), 14, True, c(statut[1] if statut[1] != 'E09A00' else '9A6A00'))
+            texte(s, 24.8, 3.6, 8.2, 0.8, '%s %s' % (statut[2], statut[0]), 14, True, c(statut[1] if statut[1] != '8A5A00' else '8A5A00'))
         if lg:
             image(s, lg, 29.0, 0.8, 3.6, 1.6, 'Logo', True)
         trait(s, 1.4, 3.4, 31.1, 0.06)
@@ -693,7 +693,7 @@ def presentation_pptx(d, r, chemin, dossier_img, accent=W.ACCENT):
         image(s, V.icone_png(th), x, y, 1.5, 1.5)
         lib, coul, forme = C.STATUTS[C.statut(d, th)]
         texte(s, x + 1.8, y - .25, 6.2, .9, C.NOMS[th], 16, True, AC)
-        texte(s, x + 8.0, y - .2, 7.4, .9, '%s %s' % (forme, lib), 12.5, True, c(coul if coul != 'E09A00' else '9A6A00'))
+        texte(s, x + 8.0, y - .2, 7.4, .9, '%s %s' % (forme, lib), 12.5, True, c(coul if coul != '8A5A00' else '8A5A00'))
         texte(s, x + 1.8, y + .6, 13.2, 1.3, (r.get('themes') or {}).get(th, {}).get('message') or C.titre(d, th), 13, couleur=TX)
     if not r.get('enjeux') and r.get('sans_enjeu'):
         s = diapo('Aucun écart net : les priorités viendront du terrain', 'Les données publiques ne distinguent pas la commune du département.', 'question')
@@ -701,7 +701,7 @@ def presentation_pptx(d, r, chemin, dossier_img, accent=W.ACCENT):
     for k, en in enumerate(r.get('enjeux', [])[:5], 1):
         th = en['theme']
         ln = DOC.notes_graphe(d, th)
-        s = diapo('%d. %s' % (k, en['titre']), C.NOMS[th], th, C.STATUTS[C.statut(d, th)], notes='Questions à poser :\n- ' + '\n- '.join(en.get('questions', [])) + ('\nPiste à discuter : ' + en['piste'] if en.get('piste') else ''))
+        s = diapo('%d. %s' % (k, en['titre']), C.NOMS[th], th, C.STATUTS[C.statut(d, th)], notes='Propositions à débattre :\n- ' + '\n- '.join(en.get('questions', [])) + ('\nPiste à discuter : ' + en['piste'] if en.get('piste') else ''))
         it = DOC.tuiles_theme(d, th)
         tuiles(s, it, 1.4, 4.7, 21.0, 3.4, 26)
         g = V.visuel_theme(d, th)
@@ -710,7 +710,7 @@ def presentation_pptx(d, r, chemin, dossier_img, accent=W.ACCENT):
         crt = DOC.carte(d, dict(r, _appui=dict(r.get('_appui') or {}, logo=None)), th, 1300, 420)
         if crt:
             image(s, crt, 22.9, 4.6, 9.7, 13.2, 'Carte', True)
-        texte(s, 12.6, 8.3, 9.8, 1, 'À débattre', 17, True, TF)
+        texte(s, 12.6, 8.3, 9.8, 1, 'Propositions à débattre', 17, True, TF)
         texte(s, 12.6, 9.4, 9.8, 6.5, en.get('questions', [])[:2], 14.5, puces=True)
         if ln:
             texte(s, 12.6, 15.6, 9.8, 2.2, ['n.d. = non disponible. ' + ln[0]] + ln[1:], 9.5, couleur=GR)

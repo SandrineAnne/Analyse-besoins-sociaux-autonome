@@ -4,12 +4,12 @@
    --pem-focus : couleur du contour de focus clavier ; elle doit garder au moins 3 contre 1 avec le fond
    (le turquoise seul n'atteint que 2,4 sur fond blanc : en thème clair, le bleu foncé sert de contour) */
 :root{
-  --pem-accent:#44B5D0; --pem-fonce:#283583; --pem-alerte:#FAB40A;
+  --pem-accent:#E39B00; --pem-fonce:#0B2545; --pem-alerte:#FFC533;
   --pem-fond:#ffffff; --pem-surface:#f4f6fa; --pem-texte:#1d2433; --pem-texte-2:#3a4256; --pem-discret:#5d6578;
   --pem-ligne:#d9dee8; --pem-ligne-forte:#b4bccb; --pem-sur-fonce:#ffffff; --pem-voile:rgba(15,19,32,.55);
   --pem-focus:var(--pem-fonce);
   /* assistant : bouton bleu foncé cerclé de jaune, en-tête bleu foncé (texte blanc : 10,9 contre 1) */
-  --pem-as-fonce:#283583; --pem-as-bord:#FAB40A; --pem-as-bord-puce:#737c90;
+  --pem-as-fonce:#0B2545; --pem-as-bord:#FFC533; --pem-as-bord-puce:#737c90;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){

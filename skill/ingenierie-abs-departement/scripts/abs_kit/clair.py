@@ -238,8 +238,8 @@ def _phrases_services(d):
 
 
 STATUTS = {  # clé -> (libellé, couleur du repère, forme)
-    'fort': ('Écart à examiner', 'ED6E6C', '▲'), 'surveiller': ('Point à surveiller', 'E09A00', '◆'),
-    'peu': ('Trop peu de cas pour conclure', '7F8AA0', '○'), 'proche': ('Proche du département', '7F8AA0', '●'), 'favorable': ('Plutôt favorable', '1F9DB2', '✓')}
+    'fort': ('Écart à examiner', '7A1F5C', '▲'), 'surveiller': ('Point à surveiller', '8A5A00', '◆'),
+    'peu': ('Trop peu de cas pour conclure', '7F8AA0', '○'), 'proche': ('Proche du département', '7F8AA0', '●'), 'favorable': ('Plutôt favorable', '1F6F5C', '✓')}
 
 
 def statut(d, theme):

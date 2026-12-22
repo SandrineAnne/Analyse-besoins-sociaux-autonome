@@ -11,7 +11,7 @@ Ta tâche : réécrire les textes, sans changer la structure ni les clés du JSO
 Règles :
 - N'écris aucun nombre qui n'est pas dans le JSON. N'arrondis pas, ne recalcule pas.
 - « resume » : 5 à 7 phrases courtes, la plus importante d'abord.
-- « enjeux » : 3 à 5 sujets. Le titre énonce le message. Deux ou trois constats chiffrés. Une question aux partenaires. Une piste « à discuter ».
+- « enjeux » : 3 à 5 sujets. Le titre énonce le message. Deux ou trois constats chiffrés. Une proposition à débattre, à l’infinitif (« Recenser les freins à l’emploi… »), jamais une question ni une conclusion. Une piste « à discuter ».
 - « themes » : un titre-message et 2 ou 3 phrases simples par thème.
 - Rapproche les chiffres qui racontent la même chose au lieu de les aligner.
 - Un écart avec le département est un sujet à examiner, jamais une conclusion. Écris « plus fréquent qu'ailleurs », jamais « la commune est pauvre ».

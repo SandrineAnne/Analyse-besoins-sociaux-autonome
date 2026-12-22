@@ -1,31 +1,31 @@
-"""Contenus types par thème : questions pour la concertation et pistes d'action à discuter.
+"""Contenus types par thème : propositions à débattre pendant la concertation et pistes d'action à discuter.
 
 Ce sont des propositions à soumettre aux partenaires et au conseil d'administration,
 jamais des conclusions. Une organisation peut adapter ce fichier à ses dispositifs.
 """
 
 QUESTIONS = {
-    'demo': ['Quels quartiers ou hameaux gagnent ou perdent des habitants, et pourquoi ?',
-             'Quels nouveaux publics arrivent (jeunes ménages, retraités, familles en difficulté) ?'],
-    'menages': ['Combien de familles monoparentales le CCAS et ses partenaires accompagnent-ils, et pour quels besoins (garde, logement, budget) ?',
-                'Les personnes vivant seules sont-elles repérées en cas de difficulté (canicule, isolement, perte d’autonomie) ?',
-                'Comment les victimes de violences intrafamiliales sont-elles repérées, mises à l’abri et accompagnées (gendarmerie, associations, logement d’urgence) ?'],
-    'revenus': ['Quelles demandes d’aide facultative ont augmenté depuis trois ans (alimentaire, énergie, loyers) ?',
-                'Quels droits sont le plus souvent non demandés par les habitants (prime d’activité, complémentaire santé solidaire, aides au logement) ?'],
-    'insertion': ['Quels freins à l’emploi reviennent le plus (mobilité, garde d’enfants, santé, maîtrise du français, numérique) ?',
-                  'Comment les jeunes sans emploi ni formation sont-ils repérés et orientés (mission locale, France Travail) ?'],
-    'logement': ['Quels logements posent problème (indignes, énergivores, inadaptés au vieillissement ou au handicap) ?',
-                 'Les ménages sans voiture accèdent-ils aux services, à l’emploi et aux soins ?'],
-    'enfance': ['Les familles trouvent-elles une solution de garde, notamment en horaires atypiques ?',
-                'Quels besoins de soutien à la parentalité remontent des écoles, de la PMI et des associations ?'],
-    'age': ['Combien de personnes âgées isolées sont connues du CCAS (registre canicule, portage de repas, visites) ?',
-            'L’offre d’aide à domicile répond-elle aux demandes, et dans quels délais ?'],
-    'handicap': ['Combien de personnes en situation de handicap le CCAS et ses partenaires connaissent-ils, et pour quelles demandes (logement adapté, transport, aide à domicile, droits) ?',
-                 'Les familles d’enfants handicapés trouvent-elles un mode de garde, une scolarisation et des loisirs adaptés ?'],
-    'sante': ['Les habitants trouvent-ils un médecin traitant ? Quels renoncements aux soins sont observés ?',
-              'Quels besoins en santé mentale et en addictions remontent des partenaires ?'],
-    'services': ['Les habitants savent-ils où s’adresser pour leurs démarches (mairie, CCAS, France services) ?',
-                 'Quelles démarches posent le plus de difficultés numériques ?'],
+    'demo': ['Repérer les quartiers ou hameaux qui gagnent ou perdent des habitants, et comprendre pourquoi.',
+             'Identifier les nouveaux publics qui arrivent (jeunes ménages, retraités, familles en difficulté).'],
+    'menages': ['Faire le point sur le nombre de familles monoparentales accompagnées par le CCAS et ses partenaires, et sur leurs besoins (garde, logement, budget).',
+                'Vérifier que les personnes vivant seules sont repérées en cas de difficulté (canicule, isolement, perte d’autonomie).',
+                'Voir avec les partenaires comment les victimes de violences intrafamiliales sont repérées, mises à l’abri et accompagnées (gendarmerie, associations, logement d’urgence).'],
+    'revenus': ['Regarder quelles demandes d’aide facultative ont augmenté depuis trois ans (alimentaire, énergie, loyers).',
+                'Repérer les droits que les habitants demandent le moins (prime d’activité, complémentaire santé solidaire, aides au logement).'],
+    'insertion': ['Recenser les freins à l’emploi qui reviennent le plus (mobilité, garde d’enfants, santé, maîtrise du français, numérique).',
+                  'Voir comment les jeunes sans emploi ni formation sont repérés et orientés (mission locale, France Travail).'],
+    'logement': ['Repérer les logements qui posent problème (indignes, énergivores, inadaptés au vieillissement ou au handicap).',
+                 'Vérifier que les ménages sans voiture accèdent aux services, à l’emploi et aux soins.'],
+    'enfance': ['Demander aux familles si elles trouvent une solution de garde, notamment en horaires atypiques.',
+                'Recueillir les besoins de soutien à la parentalité auprès des écoles, de la PMI et des associations.'],
+    'age': ['Faire le point sur le nombre de personnes âgées isolées connues du CCAS (registre canicule, portage de repas, visites).',
+            'Vérifier que l’offre d’aide à domicile répond aux demandes, et dans quels délais.'],
+    'handicap': ['Faire le point sur le nombre de personnes en situation de handicap connues du CCAS et de ses partenaires, et sur leurs demandes (logement adapté, transport, aide à domicile, droits).',
+                 'Voir si les familles d’enfants handicapés trouvent un mode de garde, une scolarisation et des loisirs adaptés.'],
+    'sante': ['Regarder si les habitants trouvent un médecin traitant, et quels renoncements aux soins sont observés.',
+              'Recueillir auprès des partenaires les besoins en santé mentale et en addictions.'],
+    'services': ['Vérifier que les habitants savent où s’adresser pour leurs démarches (mairie, CCAS, France services).',
+                 'Repérer les démarches qui posent le plus de difficultés numériques.'],
 }
 
 PISTES = {

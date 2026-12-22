@@ -3,10 +3,10 @@
 
 Exemples :
   python3 abs.py menu                                       (questions simples, sans rien connaître des commandes)
-  python3 abs.py chercher "Châtellerault" --dep 86
-  python3 abs.py tout --insee 86066 --sortie "ABS Châtellerault" --organisation organisation.json
-  python3 abs.py verifier --dossier "ABS Châtellerault"
-  python3 abs.py livrables --dossier "ABS Châtellerault" --formats rapport,synthese,html
+  python3 abs.py chercher "Lussac-les-Châteaux" --dep 86
+  python3 abs.py tout --insee 86140 --sortie "ABS Lussac-les-Châteaux" --organisation organisation.json
+  python3 abs.py verifier --dossier "ABS Lussac-les-Châteaux"
+  python3 abs.py livrables --dossier "ABS Lussac-les-Châteaux" --formats rapport,synthese,html
   python3 abs.py liste --dep 86 --sortie communes_concernees.csv
   python3 abs.py lot --dep 86 --sortie kits --organisation organisation.json
 """

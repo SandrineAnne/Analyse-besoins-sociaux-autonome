@@ -19,7 +19,7 @@ from . import visuels as V
 from .analyse import LIBELLE_CLASSE
 from .ccas import LIGNES
 
-ETAT = {'fort': ('▲', 'ED6E6C'), 'modere': ('◆', 'E09A00'), 'favorable': ('✓', '1F9DB2'), 'tres_favorable': ('✓', '1F9DB2')}
+ETAT = {'fort': ('▲', '7A1F5C'), 'modere': ('◆', '8A5A00'), 'favorable': ('✓', '1F6F5C'), 'tres_favorable': ('✓', '1F6F5C')}
 
 
 def logo(r):
@@ -76,7 +76,7 @@ def _tuiles_sante(d):
     if z:
         n = sum(1 for p in z if p['penurie_max'])
         out.append(('%d sur %d' % (n, len(z)), 'professions classées « manque le plus fort » par l’ARS', 'dont %d dans tout le département' % sum(1 for p in z if p['penurie_max'] and p['generale_dep']) if n else '',
-                    '▲' if n >= 3 else '', 'ED6E6C'))
+                    '▲' if n >= 3 else '', '7A1F5C'))
     return out[:3]
 
 
@@ -159,9 +159,9 @@ def page_enjeux(doc, d, r):
     en_ = r.get('enjeux', [])
     if len(r.get('enjeux', [])) > 2:
         M.nouvelle_page(doc)
-        M.titre_page(doc, 'question', 'L’essentiel', 'Les sujets à mettre en débat', cible='enjeux')
+        M.titre_page(doc, 'question', 'L’essentiel', 'Les sujets proposés au débat', cible='enjeux')
     else:
-        M.para(doc, 'Les sujets à mettre en débat', 14, True, M.BLEU, avant=8, apres=4)
+        M.para(doc, 'Les sujets proposés au débat', 14, True, M.BLEU, avant=8, apres=4)
     if not r.get('enjeux'):
         M.para(doc, r.get('sans_enjeu') or '')
     for k, en in enumerate(r.get('enjeux', []), 1):
@@ -175,7 +175,7 @@ def page_enjeux(doc, d, r):
             M.para(b, c, 10, apres=4)
         if en.get('questions'):
             p = M.para(b, apres=2)
-            M.ecrire(p, 'À débattre : ', 10, True, M.TURQ_F)
+            M.ecrire(p, 'Proposition à débattre : ', 10, True, M.TURQ_F)
             M.ecrire(p, en['questions'][0], 10, italique=True)
     if r.get('atouts'):
         M.espace(doc, 8)
@@ -233,7 +233,7 @@ def page_theme(doc, d, r, theme):
     M.puces(doc, txts)
     M.espace(doc, 6)
     if q:
-        M.encadre(doc, 'À débattre avec les habitants et les partenaires', q)
+        M.encadre(doc, 'Propositions à débattre avec les habitants et les partenaires', q)
     p = M.para(doc, apres=0)
     M.ecrire(p, 'Pour aller plus loin : ', 9, True, M.GRIS)
     M.lien(p, 'tous les chiffres du thème, en annexe A', 'annexe_' + theme, 9)
@@ -255,7 +255,7 @@ def rapport(d, r, chemin, outils):
     M.para(doc, 'Ce rapport décrit la population %s et ses besoins, à partir des données publiques. Il sert de point de départ : les habitants, les élus et les partenaires disent ensuite ce que les chiffres ne montrent pas.' % F.de_(com), apres=8)
     g = M.grille(doc, [1.4, 7.1, 1.4, 7.1], 3, marge=(90, 80))
     blocs = [('loupe', 'L’essentiel', 'Quatre pages : les chiffres clés, les dix thèmes et les sujets à débattre.', 'essentiel'),
-             ('demo', 'Une page par thème', 'Trois chiffres, une carte, des phrases simples et des questions.', 'theme_demo'),
+             ('demo', 'Une page par thème', 'Trois chiffres, une carte, des phrases simples et des propositions à débattre.', 'theme_demo'),
              ('piste', 'Des pistes', 'Des idées à discuter, jamais des conclusions.', 'pistes'),
              ('partenaires', 'Les partenaires', 'Qui associer, et l’appui disponible.', 'partenaires'),
              ('carte', 'Les annexes', 'Tous les tableaux, les définitions, les sources et le projet de délibération.', 'annexes'),
@@ -393,7 +393,7 @@ def synthese(d, r, chemin, outils):
     lis = [en['titre'] + '.' for en in r.get('enjeux', [])[:4]]
     M.puces(doc, (r.get('resume', [])[:1] + ['Sujets à examiner : ' + ' ; '.join(C.NOMS[en['theme']].lower() for en in r['enjeux'][:5]) + '.'] + [en['constats'][0] for en in r['enjeux'][:2] if en.get('constats')]) if lis else r.get('resume', [])[:4], 10, 4)
     M.nouvelle_page(doc)
-    M.para(doc, 'Les sujets à mettre en débat', 14, True, M.BLEU, apres=6)
+    M.para(doc, 'Les sujets proposés au débat', 14, True, M.BLEU, apres=6)
     if r.get('enjeux'):
         for k, en in enumerate(r['enjeux'][:5], 1):
             g = M.grille(doc, [1.3, 15.7], marge=(80, 70))
@@ -449,7 +449,7 @@ def fiche_theme(doc, d, r, theme):
     visuels_theme(doc, d, r, theme, 300)
     M.espace(doc, 8)
     if q:
-        M.encadre(doc, 'Les questions', q, taille=10)
+        M.encadre(doc, 'Propositions pour lancer l’échange', q, taille=10)
     g = M.grille(doc, [5.66] * 3, marge=(70, 100))
     for c, ti in zip(g.rows[0].cells, ('Ce que nous observons', 'Ce qui existe déjà', 'Ce que nous pourrions faire')):
         M.bord(c, top=(M.TURQ, 18), left=(M.LIGNE, 4), right=(M.LIGNE, 4), bottom=(M.LIGNE, 4))
@@ -530,7 +530,7 @@ def concertation(d, r, chemin, outils):
             M.para(g.rows[k].cells[1], det, 9, couleur=M.GRIS, apres=0)
     # entretien
     M.nouvelle_page(doc)
-    M.titre_page(doc, 'question', 'Écouter', 'Guide d’entretien avec un partenaire')
+    M.titre_page(doc, 'question', 'Écouter', 'Proposition de guide d’entretien avec un partenaire')
     M.para(doc, 'Structure : ______________________________        Date : ______________        Entretien mené par : ____________________', 10, apres=8)
     for q in ('Votre structure et son public dans la commune : combien de personnes, quelle évolution depuis trois ans ?', 'Quelles difficultés rencontrez-vous le plus souvent ?',
               'Quels besoins restent sans réponse aujourd’hui, et pourquoi ?', 'Qu’est-ce qui fonctionne bien et devrait être gardé ou étendu ?', 'Que pourrions-nous mieux faire ensemble ?'):
@@ -575,7 +575,7 @@ def completer(d, r, chemin, outils):
     n = len([i for i in d['indicateurs'] if i['valeurs'].get('COM') is not None])
     n1 = sum(1 for x in items if x['priorite'] == 1)
     M.titre_page(doc, 'crayon', 'À compléter · ' + com, 'Ce que seuls le CCAS et ses partenaires savent')
-    M.tuiles(doc, [(str(n), 'chiffres publics déjà prêts', 'comparés au département et à la France'), (str(n1), 'points indispensables', 'à faire avant de présenter le rapport', '▲', 'ED6E6C'),
+    M.tuiles(doc, [(str(n), 'chiffres publics déjà prêts', 'comparés au département et à la France'), (str(n1), 'points indispensables', 'à faire avant de présenter le rapport', '▲', '7A1F5C'),
                    ('31/12/2027', 'date limite', 'présentation au conseil d’administration')], 3)
     for prio, ti, ic in ((1, 'Indispensable', 'calendrier'), (2, 'Utile pour enrichir', 'loupe'), (3, 'Pour aller plus loin', 'piste')):
         l = [x for x in items if x['priorite'] == prio]

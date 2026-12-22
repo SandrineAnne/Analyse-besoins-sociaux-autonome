@@ -1,4 +1,4 @@
-# SPEC — ABS autonome — v1.1.0
+# SPEC — ABS autonome — v1.2.0
 
 Statut : version 1.0.0
 Date : 22/12/2026

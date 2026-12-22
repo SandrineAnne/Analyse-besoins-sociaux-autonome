@@ -35,7 +35,7 @@ Copier `assets/organisation-modele.json` en `organisation.json` et le remplir : 
 ## 1. Un kit pour une commune
 1. `python3 scripts/abs.py chercher "<nom>" --dep <numéro>` donne le code Insee. Plusieurs réponses : demander laquelle.
 2. `python3 scripts/abs.py collecter --insee <code> --sortie "ABS <Commune>"` écrit `donnees.json` et un premier jet `redaction.json`. La première fois, environ 1 Go est téléchargé, puis gardé. Une source en panne est signalée et n'arrête rien.
-3. **Relire et réécrire** `redaction.json` selon `references/redaction.md` : 5 à 7 phrases de résumé, 3 à 5 sujets (titre qui énonce le message, constats chiffrés, question, piste à discuter), un titre et 2 ou 3 phrases par thème. Croiser les indicateurs au lieu de les aligner. Passer `statut` à « relu » **seulement quand un humain a validé**.
+3. **Relire et réécrire** `redaction.json` selon `references/redaction.md` : 5 à 7 phrases de résumé, 3 à 5 sujets (titre qui énonce le message, constats chiffrés, proposition à débattre, piste à discuter), un titre et 2 ou 3 phrases par thème. Croiser les indicateurs au lieu de les aligner. Passer `statut` à « relu » **seulement quand un humain a validé**.
 4. `python3 scripts/abs.py verifier --dossier "ABS <Commune>"` jusqu'à zéro alerte.
 5. `python3 scripts/abs.py livrables --dossier "ABS <Commune>" --organisation organisation.json`.
 6. Ouvrir la synthèse (une feuille recto verso), le cahier de concertation et quelques pages du rapport avant de remettre.

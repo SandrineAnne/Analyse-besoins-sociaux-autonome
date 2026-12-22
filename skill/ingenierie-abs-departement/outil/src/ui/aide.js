@@ -12,7 +12,7 @@
         { cible: 'etapes', titre: 'Les étapes', texte: '<p>Cliquez sur une étape pour y aller directement.</p>' },
         { cible: 'commune', titre: 'Votre commune', texte: '<p>Tapez les premières lettres, puis choisissez dans la liste. Une intercommunalité convient aussi.</p>', avant: voir(1) },
         { cible: 'chiffres', titre: 'L’essentiel', texte: '<p>Huit chiffres clés, comparés au département.</p>', avant: () => { voir(2)(); U.vue('essentiel'); } },
-        { cible: 'themes', titre: 'Dix thèmes', texte: '<p>Chaque thème a sa page : chiffres, graphique, carte, phrases simples et questions à débattre.</p>', avant: voir(2) },
+        { cible: 'themes', titre: 'Dix thèmes', texte: '<p>Chaque thème a sa page : chiffres, graphique, carte, phrases simples et propositions à débattre.</p>', avant: voir(2) },
         { cible: 'modele', titre: 'Le tableur à remplir', texte: '<p>Téléchargez-le, remplissez les cases jaunes que vous connaissez. Que des totaux, jamais de noms.</p>', avant: voir(3) },
         { cible: 'importer', titre: 'Importer', texte: '<p>L’outil lit votre tableur et vous dit ce qu’il a reconnu.</p>', avant: voir(3) },
         { cible: 'saisie', titre: 'Ou saisir ici', texte: '<p>Vous pouvez aussi tout saisir directement, sans tableur.</p>', avant: voir(3) },

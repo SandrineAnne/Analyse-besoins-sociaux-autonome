@@ -1,6 +1,6 @@
 # Fiche du support — abs-autonome
 
-Version documentée : 1.1.0
+Version documentée : 1.2.0
 
 Pour la personne qui répond aux communes.
 

@@ -1,6 +1,6 @@
 # Décisions techniques — abs-autonome
 
-Version documentée : 1.1.0
+Version documentée : 1.2.0
 
 | Date | Décision | Pourquoi | Solution écartée |
 |---|---|---|---|

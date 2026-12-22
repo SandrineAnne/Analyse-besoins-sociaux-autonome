@@ -4,7 +4,7 @@ import os
 import re
 import sys
 
-DEFAUT = {'principale': '283583', 'accent': '44BDD0', 'accent_fonce': '157C8E'}
+DEFAUT = {'principale': '0B2545', 'accent': 'E39B00', 'accent_fonce': '1F6F5C'}
 CHAMPS = ('organisme', 'offre', 'mention', 'actions_departement', 'note_actions', 'titre_accompagnement', 'accompagnement', 'contact', 'donnees_a_fournir')
 
 
@@ -29,7 +29,7 @@ def couleurs(o):
     for k, v in ((o or {}).get('couleurs') or {}).items():
         v = str(v).lstrip('#').upper()
         if k not in c or not re.fullmatch('[0-9A-F]{6}', v):
-            sys.exit('organisation.json : couleur « %s » illisible (six caractères, ex. 283583).' % k)
+            sys.exit('organisation.json : couleur « %s » illisible (six caractères, ex. 0B2545).' % k)
         c[k] = v
     for k in ('principale', 'accent_fonce'):
         if contraste(c[k]) < 4.5:

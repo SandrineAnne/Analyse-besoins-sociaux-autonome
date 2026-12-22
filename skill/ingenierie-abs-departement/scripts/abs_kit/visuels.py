@@ -16,8 +16,8 @@ from .reseau import CACHE
 
 from .marque import PRINCIPALE, ACCENT, ACCENT_FONCE  # noqa: E402
 
-BLEU, TURQ, ROSE, JAUNE = '#' + PRINCIPALE, '#' + ACCENT, '#ED6E6C', '#FAB40A'
-TXT, GRIS, LIGNE, PALE = '#1D2430', '#5B6470', '#D5DAE3', '#EEF7F9'
+BLEU, TURQ, ROSE, JAUNE = '#' + PRINCIPALE, '#' + ACCENT, '#C1121C', '#FFC533'
+TXT, GRIS, LIGNE, PALE = '#17202A', '#56616D', '#D9DDE2', '#F4F6F8'
 BARRES = {'COM': BLEU, 'EPCI': TURQ, 'DEP': '#9AA5B8', 'FR': '#CBD2DD'}
 e = html.escape
 POLICE = "Arial, 'Liberation Sans', Helvetica, sans-serif"
@@ -146,7 +146,7 @@ def illustration(avec_cadre=False):
         return s
 
     def arbre(x, y, r):
-        return '<path %s d="M%d %dv%d"/><circle cx="%d" cy="%d" r="%d" fill="#E3F5F8" stroke="%s" stroke-width="4"/>' % (tb, x, y, -int(r * 1.2), x, y - int(r * 1.9), r, TURQ)
+        return '<path %s d="M%d %dv%d"/><circle cx="%d" cy="%d" r="%d" fill="#FFF3D0" stroke="%s" stroke-width="4"/>' % (tb, x, y, -int(r * 1.2), x, y - int(r * 1.9), r, TURQ)
 
     def personne(x, y, h, coul, canne=False, fauteuil=False):
         if fauteuil:
@@ -331,7 +331,7 @@ def panneau_sante(d, largeur=370):
         court = {'zmk': 'Kinésithérapeutes', 'zdent': 'Dentistes', 'zmed': 'Généralistes'}.get(q['champ'], q['profession'])
         lignes.append((court, [
             lambda y, n=n: _t(172, y + 5, 'n.d.' if n is None else F.nombre(n), 15, BLEU if n else GRIS, bool(n), 'middle'),
-            lambda y, lib=lib, pen=pen: _t(212, y + 5, '▲ Manque le plus fort' if pen else '● ' + lib[0].upper() + lib[1:], 13, '#B5403E' if pen else GRIS, pen)]))
+            lambda y, lib=lib, pen=pen: _t(212, y + 5, '▲ Manque le plus fort' if pen else '● ' + lib[0].upper() + lib[1:], 13, '#7A1F5C' if pen else GRIS, pen)]))
     s = _tableau_svg('Qui soigne sur place ?', ['Sur place', 'Classement de l’ARS'], lignes,
                      'ARS : Agence régionale de santé. Sources : Annuaire Santé (décembre 2026), zonages (%s).' % (d['zonage_sante'].get('date_maj') or ''), largeur, [(172, 'middle'), (212, 'start')])
     return s

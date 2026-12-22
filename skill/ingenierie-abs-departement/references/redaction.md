@@ -23,7 +23,7 @@ Lecteurs : élus du conseil d'administration, partenaires, parfois habitants. Il
   "enjeux": [
     {"theme": "revenus", "titre": "Titre-message",
      "constats": ["Phrase chiffrée 1.", "Phrase chiffrée 2."],
-     "questions": ["Question aux partenaires"],
+     "questions": ["Proposition à débattre, à l’infinitif : « Recenser les freins… »"],
      "piste": "Piste à discuter."}
   ],
   "atouts": ["Point d'appui chiffré."],

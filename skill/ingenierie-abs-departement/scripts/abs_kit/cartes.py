@@ -14,7 +14,7 @@ from . import ouvertes as O
 from .reseau import CACHE, lire_json
 from .visuels import _t, svg, couper, largeur_texte, BLEU, TURQ, ROSE, TXT, GRIS
 
-RAMPE = ['#E4F4F7', '#B4DFE8', '#79C3D4', '#3F93B4', '#2C5C97']
+RAMPE = ['#EDF4E3', '#C3DDB4', '#84BD98', '#3C8C85', '#155064']
 CARTES = {  # thème -> (clé, titre, unité, décimales, source, raison du n.d., phrase de sens)
     'demo': ('evol_pop', 'Évolution de la population par an, 2017-2023', '%', 1, 'Insee, recensements 2017 et 2023', 'donnée absente'),
     'menages': ('menages_seuls', 'Ménages d’une seule personne', '%', 0, 'Insee, recensement 2023', 'moins de 50 ménages'),
@@ -219,7 +219,7 @@ def carte_theme(d, theme, largeur=440, hauteur=500, logo=None, auteur=None):
         p.append('<path d="%s" fill="%s" stroke="#fff" stroke-width="1.2"%s/>' % (chem[c], coul(c), '' if c in groupe else ' opacity=".55"'))
     nd_vu = any(cle not in com[c]['v'] for c in chem)
     # limite de l'intercommunalité : contour épais dessiné sous un second aplat
-    p.append('<g>' + ''.join('<path d="%s" fill="none" stroke="%s" stroke-width="5" stroke-linejoin="round"/>' % (chem[c], '#5B6470') for c in groupe if c in chem) + '</g>')
+    p.append('<g>' + ''.join('<path d="%s" fill="none" stroke="%s" stroke-width="5" stroke-linejoin="round"/>' % (chem[c], '#56616D') for c in groupe if c in chem) + '</g>')
     p.append(''.join('<path d="%s" fill="%s" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/>' % (chem[c], coul(c)) for c in groupe if c in chem))
     p.append('<path d="%s" fill="none" stroke="%s" stroke-width="5" stroke-linejoin="round"/>' % (chem[ici], ROSE))
 
@@ -290,7 +290,7 @@ def carte_theme(d, theme, largeur=440, hauteur=500, logo=None, auteur=None):
         if nd_vu:
             p.append('<rect x="%.1f" y="%.1f" width="22" height="12" fill="url(#nd)" stroke="#B6BECB"/>' % (5 * w + 14, y - 12) + _t(5 * w + 42, y - 1, 'n.d.', 12.5, TXT))
     p.append('<path d="M%.1f %.1fh22" stroke="%s" stroke-width="4"/>' % (0, y + 32, ROSE) + _t(28, y + 36, d['territoires']['COM']['nom'], 12.5, TXT) +
-             ('<path d="M%.1f %.1fh22" stroke="#5B6470" stroke-width="4"/>' % (40 + largeur_texte(d['territoires']['COM']['nom'], 12.5) + 10, y + 32) + _t(78 + largeur_texte(d['territoires']['COM']['nom'], 12.5), y + 36, 'limite de l’intercommunalité', 12.5, TXT) if ep else ''))
+             ('<path d="M%.1f %.1fh22" stroke="#56616D" stroke-width="4"/>' % (40 + largeur_texte(d['territoires']['COM']['nom'], 12.5) + 10, y + 32) + _t(78 + largeur_texte(d['territoires']['COM']['nom'], 12.5), y + 36, 'limite de l’intercommunalité', 12.5, TXT) if ep else ''))
     note = 'Source : %s. %s%sCommunes hors du département non représentées. Projection : équirectangulaire locale (WGS 84). %s' % (
         source, ('n.d. : %s. ' % motif) if nd_vu and not symboles else '', '' if entier else 'Classes : cinq groupes égaux de communes du département. ', auteur or '')
     if symboles:
