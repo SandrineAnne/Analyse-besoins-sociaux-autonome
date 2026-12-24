@@ -4,6 +4,10 @@
 
 ### [➜ Trouver ma commune](https://sandrineanne.github.io/Analyse-besoins-sociaux-autonome/)
 
+> 🟢 **Utilisable dès maintenant.** Le diagnostic de 34 857 communes est prêt. Aucun centre d'action sociale ne l'a encore éprouvé : le premier retour sera précieux.
+>
+> Un défaut, une idée ? [Le dire ici](https://github.com/SandrineAnne/Analyse-besoins-sociaux-autonome/issues) : une correction peut arriver le jour même. [Ce que veut dire cet état](https://sandrineanne.github.io/#ou-en-sont-les-outils).
+
 Chaque centre communal ou intercommunal d'action sociale (CCAS, CIAS) doit présenter une **analyse des besoins sociaux** à son conseil d'administration **avant le 31 décembre 2027**. **Cet outil est pensé pour les petites communes, celles qui n'ont ni bureau d'études, ni statisticien.**
 
 Ici, le diagnostic est déjà prêt pour **34 857 communes et 1 249 intercommunalités**. Il reste à y mettre ce que les chiffres ne disent pas.
@@ -34,7 +38,7 @@ Les documents de Lussac-les-Châteaux, 2 263 habitants. Partout, **le rouge, c'e
 Département, intercommunalité, agence d'ingénierie : la méthode complète est dans [`skill/ingenierie-abs-departement`](skill/ingenierie-abs-departement). Vous y mettez votre nom, votre logo, vos couleurs et vos partenaires. Elle marche **avec n'importe quel assistant IA, ou sans**, en ligne de commande. La mise à jour annuelle est décrite pas à pas.
 
 ## Où en est ce projet
-**Une démonstration, publiée à titre personnel pour montrer ce qui est possible. Elle n'engage aucune institution.**
+**Utilisable dès maintenant, et publié à titre personnel : cet outil n'engage aucune institution.**
 
 - **Vérifié :** les 100 fichiers s'ouvrent sans erreur ni connexion ; chaque valeur absente est accompagnée de sa raison ; parcours complet testé dans Chromium et Firefox.
 - **Pas encore vérifié :** l'usage par de vrais CCAS, l'ouverture dans Word et PowerPoint, l'accessibilité (aucun audit).
