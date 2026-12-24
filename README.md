@@ -41,6 +41,7 @@ Département, intercommunalité, agence d'ingénierie : la méthode complète es
 **Utilisable dès maintenant, et publié à titre personnel : cet outil n'engage aucune institution.**
 
 - **Vérifié :** les 100 fichiers s'ouvrent sans erreur ni connexion ; chaque valeur absente est accompagnée de sa raison ; parcours complet testé dans Chromium et Firefox.
+- **Rejoué à chaque modification :** les règles de calcul et le parcours complet, par un robot. [![Essais](https://github.com/SandrineAnne/Analyse-besoins-sociaux-autonome/actions/workflows/essais.yml/badge.svg)](https://github.com/SandrineAnne/Analyse-besoins-sociaux-autonome/actions/workflows/essais.yml)
 - **Pas encore vérifié :** l'usage par de vrais CCAS, l'ouverture dans Word et PowerPoint, l'accessibilité (aucun audit).
 - **Limites :** Mayotte est absente, faute de données publiées. Paris est comparée à la France. Une petite commune a beaucoup de « non disponible » : c'est la protection des personnes.
 
