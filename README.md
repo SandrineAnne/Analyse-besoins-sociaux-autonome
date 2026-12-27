@@ -6,7 +6,7 @@
 
 > 🟢 **Utilisable dès maintenant.** Le diagnostic de 34 857 communes est prêt. Aucun centre d'action sociale ne l'a encore éprouvé : on cherche le premier volontaire, café non fourni.
 >
-> Un défaut, une idée ? [Le dire ici](https://github.com/SandrineAnne/Analyse-besoins-sociaux-autonome/issues) (compte GitHub gratuit nécessaire) : une correction peut arriver le jour même. [Ce que veut dire cet état](https://sandrineanne.github.io/#ou-en-sont-les-outils).
+> Un défaut, une idée ? [Écrire une carte postale](https://sandrineanne.github.io/ecrire/?outil=besoins-sociaux), sans compte, ou [ouvrir un ticket](https://github.com/SandrineAnne/Analyse-besoins-sociaux-autonome/issues) (compte GitHub gratuit nécessaire) : une correction peut arriver le jour même. [Ce que veut dire cet état](https://sandrineanne.github.io/#ou-en-sont-les-outils).
 >
 > **DSI, OPSN, intercommunalité ?** [L'installer chez soi, ou le refaire à son nom](https://sandrineanne.github.io/reprendre/#besoins-sociaux).
 
