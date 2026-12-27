@@ -6,7 +6,7 @@
 
 > 🟢 **Utilisable dès maintenant.** Le diagnostic de 34 857 communes est prêt. Aucun centre d'action sociale ne l'a encore éprouvé : on cherche le premier volontaire, café non fourni.
 >
-> Un défaut, une idée ? [Le dire ici](https://github.com/SandrineAnne/Analyse-besoins-sociaux-autonome/issues) : une correction peut arriver le jour même. [Ce que veut dire cet état](https://sandrineanne.github.io/#ou-en-sont-les-outils).
+> Un défaut, une idée ? [Le dire ici](https://github.com/SandrineAnne/Analyse-besoins-sociaux-autonome/issues) (compte GitHub gratuit nécessaire) : une correction peut arriver le jour même. [Ce que veut dire cet état](https://sandrineanne.github.io/#ou-en-sont-les-outils).
 >
 > **DSI, OPSN, intercommunalité ?** [L'installer chez soi, ou le refaire à son nom](https://sandrineanne.github.io/reprendre/#besoins-sociaux).
 
@@ -47,7 +47,7 @@ Département, intercommunalité, agence d'ingénierie : la méthode complète es
 - **Pas encore vérifié :** l'usage par de vrais CCAS, l'ouverture dans Word et PowerPoint, l'accessibilité (aucun audit).
 - **Limites :** Mayotte est absente, faute de données publiées. Paris est comparée à la France. Une petite commune a beaucoup de « non disponible » : c'est la protection des personnes.
 
-Un retour, une erreur, une idée ? Ouvrez une [discussion ou un signalement](https://github.com/SandrineAnne/Analyse-besoins-sociaux-autonome/issues), sans jamais y mettre de donnée sur une personne.
+Un retour, une erreur, une idée ? Ouvrez une [discussion ou un signalement](https://github.com/SandrineAnne/Analyse-besoins-sociaux-autonome/issues) (compte GitHub gratuit nécessaire), sans jamais y mettre de donnée sur une personne.
 
 ## Utiliser hors ligne
 Ouvrez le fichier de votre département dans [`departements/`](departements), téléchargez-le, puis ouvrez-le d'un double-clic. Un lien direct vers une commune : ajoutez `#` et son code Insee (pas son code postal) à l'adresse, par exemple [`abs-86-vienne.html#86140`](https://sandrineanne.github.io/Analyse-besoins-sociaux-autonome/departements/abs-86-vienne.html#86140).
