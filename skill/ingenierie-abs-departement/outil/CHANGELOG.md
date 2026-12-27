@@ -1,5 +1,8 @@
 # Journal des versions — abs-autonome
 
+## 2026-12-27, sans changement de calcul
+- « Un mot pour l’atelier ? », en bas de l’outil : une carte postale pour dire un défaut ou une idée, sans compte. Rien de ce qui est saisi ne part avec.
+
 ## [1.3.0] — 2026-12-22
 ### Ajouté
 - Recherche par code postal ou par code Insee, dans l'outil et sur la page d'accueil.
