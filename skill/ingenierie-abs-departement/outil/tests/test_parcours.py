@@ -42,7 +42,7 @@ class Essai:
 
     def donner(self, geste, fichier):
         with self.p.expect_file_chooser() as c: self.p.click(geste)
-        c.value.set_files(str(fichier)); self.p.wait_for_function("document.querySelector('.msg') || document.getElementById('toast').textContent"); self.p.wait_for_timeout(300)
+        c.value.set_files(str(fichier)); self.p.locator('.msg, #toast:not(:empty)').first.wait_for(state='attached'); self.p.wait_for_timeout(300)
 
 
 def test_parcours_complet_sans_reseau():
