@@ -8,6 +8,8 @@
 >
 > Un défaut, une idée ? [Écrire une carte postale](https://sandrineanne.github.io/ecrire/?outil=besoins-sociaux), sans compte, ou [ouvrir un ticket](https://github.com/SandrineAnne/Analyse-besoins-sociaux-autonome/issues) (compte GitHub gratuit nécessaire) : une correction peut arriver le jour même. [Ce que veut dire cet état](https://sandrineanne.github.io/#ou-en-sont-les-outils).
 >
+> **Déjà téléchargé ?** [Le mettre à jour, pas à pas](https://sandrineanne.github.io/mettre-a-jour/#besoins-sociaux). Rien d'urgent, rien à casser : l'ancien fichier reste là, et le travail se garde.
+>
 > **DSI, OPSN, intercommunalité ?** [L'installer chez soi, ou le refaire à son nom](https://sandrineanne.github.io/reprendre/#besoins-sociaux).
 
 Chaque centre communal ou intercommunal d'action sociale (CCAS, CIAS) doit présenter une **analyse des besoins sociaux** à son conseil d'administration **avant le 31 décembre 2027**. **Cet outil est pensé pour les petites communes, celles qui n'ont ni bureau d'études, ni statisticien.**
